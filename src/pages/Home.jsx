@@ -42,7 +42,7 @@ const Home = () => {
                     <nav className="nav-container">
                         <div className="logo">
                             <i className="fas fa-spine"></i>
-                            <img src={logo} alt="Chiro Logo" style={{ width: '200px', height: '80px', marginRight: '10px' }} />
+                            <img src="https://ik.imagekit.io/nhu6ngxhk/NexusBusiness/LOGO%20CAROLINA%20Y%20ADONAY.png?updatedAt=1760043788315" alt="Chiro Logo" style={{ width: '200px', height: '80px', marginRight: '10px' }} />
                         </div>
 
                         <ul className="nav-menu">
@@ -157,7 +157,7 @@ const Home = () => {
                     <div className="footer-container">
                         <div className="footer-logo">
                             <img
-                                src={logo}
+                                src="https://ik.imagekit.io/nhu6ngxhk/NexusBusiness/LOGO%20CAROLINA%20Y%20ADONAY.png?updatedAt=1760043788315"
                                 alt="Chiro Logo"
                                 style={{ width: "150px", height: "60px", marginBottom: "10px" }}
                             />
