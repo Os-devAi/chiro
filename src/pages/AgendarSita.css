@@ -1,0 +1,92 @@
+.agendar-container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+
+.agendar-container h2 {
+    color: #103754;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.agendar-container p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 1rem;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+label {
+    font-weight: 600;
+    color: #103754;
+    font-size: 0.95rem;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border 0.3s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #2c8f7b;
+    outline: none;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+button {
+    background: #2c8f7b;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #246d5f;
+}
+
+/* 🌐 Responsividad */
+@media (max-width: 600px) {
+    .agendar-container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+
+    input,
+    textarea,
+    button {
+        font-size: 0.95rem;
+    }
+}
