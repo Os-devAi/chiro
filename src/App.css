@@ -275,6 +275,12 @@ body {
     padding: 0.7rem 1.2rem;
     font-size: 0.9rem;
   }
+
+  .nav-container .btn-appointment {
+    max-width: 150px;
+    text-align: center;
+  }
+
 }
 
 /* Additional Sections */
